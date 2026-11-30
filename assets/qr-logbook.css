@@ -1,0 +1,2 @@
+.qr-box{padding:16px;border:1px solid #c5d9e8;border-radius:12px;background:#f0f6fc}
+.qr-box h2{margin:0 0 5px;font-size:18px}.qr-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.qr-actions input{flex:1;min-width:140px}.qr-actions [hidden]{display:none!important}.qr-box p{margin:8px 0 0}.qr-error{color:#a61b1b;font-weight:600}.qr-ok{color:#166534;font-weight:600}#logbook-form [data-time]{margin-top:6px;align-self:flex-start}
